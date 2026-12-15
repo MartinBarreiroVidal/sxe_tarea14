@@ -1,6 +1,6 @@
 ## Tarea 14 SXE - Martín Barreiro
 
-### 1. 
+### 1. Copia y Restauración
 
 Realizamos una copia completa en formato ZIP (incluyendo el filestore) de demo y la restauramos como demo_rest marcándola como copia:
 ![alt text](<capturas/Captura desde 2026-12-11 09-57-01.png>)
@@ -8,7 +8,7 @@ Realizamos una copia completa en formato ZIP (incluyendo el filestore) de demo y
 Ejecutamos el recuento de contactos, facturas y adjuntos (`sql/00_recuento.sql`) en `demo` y en `demo_rest`, comprobando que devuelven exactamente los mismos valores:
 ![alt text](<capturas/Captura desde 2026-12-11 12-49-13.png>)
 
-### 2. Archivo `sql/C2.sql` + Comprobación en Odoo
+### 2. Consultas
 
 Consultamos las personas de contacto (no empresas) junto con su correo, el nombre de su empresa y el país (`sql/C1.sql`):
 ![alt text](<capturas/Captura desde 2026-12-11 13-41-38.png>)
